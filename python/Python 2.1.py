@@ -11,12 +11,12 @@ def analyze(source: str) -> beniget.DefUseChains:
     return duc
 
 
-if __name__ == "__main__":
-    sample = "total = price * quantity - discount_rate\nprint(total)"
+if __name__ == '__main__':
+    sample = 'total = price * quantity\nprint(total)'
     analyze(sample)
 
     price = 10
-    quantity = 5
-    discount_rate = 2
+        quantity = 5
+        discount_rate = 2
     total = price * quantity - discount_rate
-    print(total)
+        print(total)

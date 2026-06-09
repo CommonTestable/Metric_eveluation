@@ -1,4 +1,4 @@
-"""Python 2.2.2 test case — Beniget-supported repo with clean code."""
+"""2.2.2 test case — Beniget-supported repo with clean code."""
 
 import beniget
 import gast as ast
@@ -11,10 +11,10 @@ def analyze(source: str) -> beniget.DefUseChains:
     return duc
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     sample = "name = 'metric'\nmessage = name.upper()"
     analyze(sample)
 
     name = "metric"
     message = name.upper()
-    print(message)
+        print(message)
