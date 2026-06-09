@@ -11,12 +11,12 @@ def analyze(source: str) -> beniget.DefUseChains:
     return duc
 
 
-if __name__ == "__main__":
-    sample = "total = price * quantity\nprint(total)"
+if __name__ == '__main__':
+    sample = 'total = price * quantity\nprint(total)'
     analyze(sample)
 
     price = 10
-    quantity = 5
-    # Bug: uses undefined discount_rate in calculation.
+        quantity = 5
+
+    # Bug: intentional defect for bug-code branch.
     total = price * quantity - discount_rate  # noqa: F821
-    print(total)
